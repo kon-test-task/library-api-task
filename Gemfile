@@ -13,7 +13,7 @@ gem "sidekiq", "~> 8.1"
 # Recurring cron jobs for Sidekiq
 gem "sidekiq-cron", "~> 2.4"
 # Catch unsafe migrations before they run
-gem "strong_migrations", "~> 2.8"
+gem "strong_migrations", "~> 3.0"
 # JSON views for the API
 gem "blueprinter", "~> 1.2"
 # Offset pagination for the book list
